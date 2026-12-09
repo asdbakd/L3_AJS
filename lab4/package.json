@@ -1,0 +1,17 @@
+{
+  "name": "l3_ajs",
+  "version": "1.0.0",
+  "description": "ЛР4: асинхронный JavaScript — запросы к JSONPlaceholder на коллбэках, промисах и async/await",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "callbacks": "node src/callbacks.js",
+    "promises": "node src/promises.js",
+    "async": "node src/async-await.js",
+    "event-loop": "node docs/event-loop-example.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC"
+}
