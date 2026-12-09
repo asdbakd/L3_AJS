@@ -1,7 +1,5 @@
 # L3_AJS — HTTP, Postman, JSONPlaceholder
 
-Группа Т-491, № по журналу 11.
-
 Запросы к https://jsonplaceholder.typicode.com выполнены в Postman (метод GET).
 
 | Скриншот | Запрос |
